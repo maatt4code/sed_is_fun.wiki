@@ -18,6 +18,9 @@ where:
 ## Replace Content from File
 `sed -i 's/Pattern to look for/Pattern to replace with/g' filename_pattern`
 
-Escaped Characters:
+## Manipulate line from command line
+`echo 'line to manipulate' | sed -r 's/Pattern to look for/Pattern to replace with/g'`
+
+## Escaped Characters:
 * `\`
 * `.`
